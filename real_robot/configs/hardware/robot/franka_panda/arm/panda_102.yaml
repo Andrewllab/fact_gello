@@ -1,0 +1,6 @@
+_target_: real_robot_env.robot.hardware_franka.FrankaArm
+name: "Panda 102 Arm"
+ip_address: "10.10.10.110"
+port: 50053
+#default_reset_pose: [0.2719, -0.5165, 0.2650, -1.6160, -0.0920, 1.6146, -1.9760]
+default_reset_pose: [-0.0228, -0.3524, -0.0125, -2.1719,  0.0744,  1.6508, -2.4758]
